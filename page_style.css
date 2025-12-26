@@ -1,0 +1,80 @@
+.logo-box{
+
+    
+   
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.image-box{
+    width:196px;
+    height: 196px;
+   
+    margin-top: 10px;
+    
+    object-fit: contain;
+
+}
+.i{
+    height: 100%;
+    width:100%;
+}
+.button-box{
+    position: absolute;
+    top:12px;
+    right:0px;
+}
+.English-button{
+    border-color: transparent;
+    background-color: transparent;
+}
+.English-button:hover{
+    color:gray;
+}
+.privacy-button{
+    background-color: transparent;
+    border-color: transparent;
+}
+.privacy-button:hover{
+    color:gray;
+}
+.para{
+    color:black;
+    text-align: center;
+    font-weight: bold;
+    font-size:30px;
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+.num{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.info{
+    display: flex;
+    justify-content: center;
+}
+.show{
+    width: 200px;
+    height:40px;
+    font-weight: bold;
+    color:grey;
+    background-color: transparent;
+    border-color: grey;
+    border: 1px solid;
+    font-size: large;
+    border-radius:10px;
+}
+.show:hover{
+    color:#021bfa;
+    border-color: #021bfa;
+    border:1px solid;
+}
+.icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
